@@ -7,6 +7,15 @@
 * subreddit: The subreddit the bot will be running on
 * multiprocess: Leave as false, the bot does not currently support multiprocess functionality
 
+### [logging]
+* dest: The destination to save the logs(flatfile or mysql)
+
+### [mysql]
+* hostname: MySQL server IP address(if using MySQL)
+* username: MySQL server username(if using MySQL)
+* password: MySQL server password(if using MySQL)
+* database: MySQL database name(if using MySQL)
+
 ### [trade]
 * link_id: The post ID for the current confirmed trade thread
 * equal: What the bot will respond with if a user attempts to confirm a trade with themselves
@@ -22,11 +31,3 @@
 * link_id: The post ID for the current Heatware thread
 * regex: The regular expression for the Heatware URL searching
 * respond: Whether or not to respond when a Heatware URL is added
-
-### [post]
-* start: ???
-* end: ???
-* name: ???
-* text: What the bot puts in the body of Confirmed Trade Thread post
-* msg_title: What the title of the modmail is when the new trade thread is posted
-* message: The body of the message when the bot sends a modmail
